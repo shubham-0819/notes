@@ -5,7 +5,7 @@
 
 My personal knowledge base containing notes, documentation, and learnings about various technologies and concepts in software development.
 
-## 🛠️ Tech Stack
+### 🛠️ Tech Stack
 
 This documentation site is built using:
 
