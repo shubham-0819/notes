@@ -6,7 +6,7 @@
     
     Software Developer passionate about building scalable systems and learning new technologies.
     
-    Currently working at RoboMQ as a Software Engineer.
+    Currently working at Barco Electronics as a Senior Software Engineer.
     
     [:octicons-mark-github-16: GitHub](https://github.com/shubham-0819)
 
@@ -15,37 +15,62 @@
     Technologies I work with:
     
     Frontend:
-    - Angular
-    - React
+    - Angular/React
     - JavaScript/TypeScript
     - HTML/CSS
     
     Backend:
     - Node.js
-    - Java
     - Python
     
     Database:
-    - PostgreSQL
     - MongoDB
     - Redis
+    - PostgreSQL
     
     DevOps & Cloud:
     - Docker
     - Kubernetes
     - AWS
+      - EC2
+      - S3
+    - Azure cloud
+      - Azure Iothub
+      - Azure app functions
+      - Azure APIM
+      - Azure Storage account
+      - Azure databricks
+      - Azure data factory
+      - Azure synapse analytics
+      - Azure sql
+      - AKS
+      - Azure entraid
+    - Devops
+      - Github & Gitlab
+      - Kibana
+      - Grafana
+      - Key-clock
+      - ArgoCD
+      - Vault
+      - Nexus repository manager
+      - Jfrog
+    - Misc
+      - Android
+      - Android MDEP
+      - ADB
 
 -   :material-school: __Education & Experience__
     - Bachelors Degree in Computer Science & Engineering - [Dr. A. P. J. Abdul Kalam University](https://www.aku.ac.in/website)
-    - Software Engineer at [RoboMq]() ( Present)
-    - Software Engineer at [MapMyIndia](https://www.mapmyindia.com/)
-    - Intern at [MapMyIndia](https://www.mapmyindia.com)
+    - Intern at [MapMyIndia](https://www.mapmyindia.com) 2021
+    - Software Engineer at [MapMyIndia](https://www.mapmyindia.com/) -  2021-2026
+    - Software Engineer at [RoboMq](https://www.robomq.io/) - 2026
+    - Senior software engineer [Barco](https://www.barco.com/en/product/xms-cloud-management-platform) - present
 
 -   :material-file-document-outline: __Resume__
     
-    Download my detailed resume to learn more about my experience and skills.
+    Download my detailed resume to know more about my experience and skills.
     
-    [:octicons-download-16: Download Resume](https://drive.google.com/file/d/1fdV2YNiwW8oDGDWgL7GngQMyLCUyGpzo/view?usp=sharing)
+    [:octicons-download-16: Download Resume](https://drive.google.com/file/d/1Puewqd06xvWez_5dUyL8RUKwF2ScQ9KL/view?usp=sharing)
 
     
 
